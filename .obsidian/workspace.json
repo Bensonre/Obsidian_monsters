@@ -1,0 +1,303 @@
+{
+  "main": {
+    "id": "e6581822ba307ef9",
+    "type": "split",
+    "children": [
+      {
+        "id": "7ba029e74b80760f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "78c63b09d63f916c",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Brews/The Hunt.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "The Hunt"
+            }
+          },
+          {
+            "id": "06a713c949215128",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03_Monsters/Mystic Arts/Hobgoblins/Hobgoblin Warbands.md",
+                "mode": "preview",
+                "source": true,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Hobgoblin Warbands"
+            }
+          },
+          {
+            "id": "3aa3cf50c4557272",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03_Monsters/Mystic Arts/Hobgoblins/Hobgoblin Pikeman.md",
+                "mode": "preview",
+                "source": true,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Hobgoblin Pikeman"
+            }
+          },
+          {
+            "id": "fb5b456b189261a8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03_Monsters/My_Hombrew/Gnolls/Gnoll Barbed  Archer.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Gnoll Barbed  Archer"
+            }
+          },
+          {
+            "id": "c13881f8ee7bd05e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03_Monsters/Mystic Arts/Hobgoblins/Hobgoblin Wolfrider.md",
+                "mode": "preview",
+                "source": true,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Hobgoblin Wolfrider"
+            }
+          },
+          {
+            "id": "923fc2970b2f9809",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03_Monsters/Young Bronze Dragon.md",
+                "mode": "preview",
+                "source": true,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Young Bronze Dragon"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ad165e2cb1d7be1d",
+    "type": "split",
+    "children": [
+      {
+        "id": "2080b0dda7ec86e8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ae5f8849f862fad5",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "5bbae392f1de9e3f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "illino",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "89b1146a4c2b0e64",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 313.5
+  },
+  "right": {
+    "id": "cc7050565f47533e",
+    "type": "split",
+    "children": [
+      {
+        "id": "d4b08b001cc178dc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1510e00b7e055323",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "03_Monsters/Mystic Arts/Hobgoblins/Hobgoblin Pikeman.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": true,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Hobgoblin Pikeman"
+            }
+          },
+          {
+            "id": "4b307be6fd55b189",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "06) The Corvid Compendium/Monsters/10) Demon/Gnoll Cackles/Gnoll Cackle Chief.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Gnoll Cackle Chief"
+            }
+          },
+          {
+            "id": "09783d1ce0af51ec",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "alphabetical",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "e114ba1da2220339",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "butterbull.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of butterbull"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-leaflet-plugin:Open Leaflet Map": false
+    }
+  },
+  "active": "3aa3cf50c4557272",
+  "lastOpenFiles": [
+    "03_Monsters/Mystic Arts/Hobgoblins/Hobgoblin Archer.md",
+    "03_Monsters/Mystic Arts/Hobgoblins/Hobgoblin Pikeman.md",
+    "03_Monsters/Mystic Arts/Hobgoblins/Hobgoblin Lieutenant.md",
+    "03_Monsters/Mystic Arts/Hobgoblins/Hobgoblin Commander.md",
+    "03_Monsters/Mystic Arts/Hobgoblins/Hobgoblin Wolfrider.md",
+    "03_Monsters/Mystic Arts/Hobgoblins/Warband Dire Wolf.md",
+    "06) Weapons/The Slumbering Phoenix, +1.md",
+    "03_Monsters/My_Hombrew/Sidekicks/Claytons Squire.md",
+    "zaptor.md",
+    "Brews/The Hunt.md",
+    "03_Monsters/My_Hombrew/Giant ant.md",
+    "03_Monsters/My_Hombrew/characters/Illinoise Smith.md",
+    "03_Monsters/Mystic Arts/Hobgoblins/Hobgoblin Warbands.md",
+    "03_Monsters/Mystic Arts/Hobgoblins/Hobgoblin General.md",
+    "03_Monsters/Mystic Arts/Hobgoblins/Hobgoblin Vanguard.md",
+    "03_Monsters/Bandit Captain.md",
+    "03_Monsters/My_Hombrew/Gnolls/Gnoll Barbed  Archer.md",
+    "03_Monsters/Young Bronze Dragon.md",
+    "03_Monsters/My_Hombrew/characters",
+    "03_Monsters/Mystic Arts/Hobgoblins/Hobgoblin Regular.md",
+    "03_Monsters/Mystic Arts/Hobgoblins/Hobgoblin Steelmage.md",
+    "03_Monsters/My_Hombrew/Sidekicks/Twink.md",
+    "05) Homebrew Alley/05) Homebrew Alley.md",
+    "Untitled.base",
+    "06.md",
+    "Beans of Skill.md",
+    "SRD_CC_v5.2.1.pdf",
+    "03_Monsters/My_Hombrew/Formica- Giant Ant tamer.md",
+    "03_Monsters/My_Hombrew/EarthQuack.md",
+    "05) Homebrew Alley/Attachments/Pasted image 20260220205244.png",
+    "06) Weapons/Pasted image 20260119212504.jpg",
+    "05) Homebrew Alley/Attachments/Pasted image 20260119212409.png",
+    "06) Weapons",
+    "05) Homebrew Alley/Attachments/Pasted image 20251107183830.png",
+    "05) Homebrew Alley/Attachments/Pasted image 20251107183745.png",
+    "03_Monsters/Obijima",
+    "03_Monsters/My_Hombrew/Beasts",
+    "03_Monsters/My_Hombrew/True Blue",
+    "05) Homebrew Alley/Attachments/Pasted image 20250905230140.png",
+    "05) Homebrew Alley/Attachments/Pasted image 20250928144451.png",
+    "05) Homebrew Alley/Attachments/Pasted image 20250928144753.png",
+    "05) Homebrew Alley/Attachments/Pasted image 20250928144804.png",
+    "05) Homebrew Alley/Attachments/Pasted image 20250928144852.png",
+    "03_Monsters/Mystic Arts/Kobolds",
+    "Untitled",
+    "Brews",
+    "06) The Corvid Compendium/Monsters/Untitled.canvas",
+    "01) Players/03) Character Classes/Untitled.canvas"
+  ]
+}
